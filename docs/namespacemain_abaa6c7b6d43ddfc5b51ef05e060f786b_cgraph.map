@@ -1,0 +1,5 @@
+<map id="main.view_setup" name="main.view_setup">
+<area shape="rect" id="Node000001" title="Shows the first&#45;run page for creating the admin account." alt="" coords="5,5,125,35"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#acf37f8cac435e30b059d8778d8cbfdcf" title="Checks whether any admin account has been created." alt="" coords="173,5,302,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,18,160,20,154,20,125,23"/>
+</map>

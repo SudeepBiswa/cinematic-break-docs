@@ -1,0 +1,11 @@
+<map id="main.home" name="main.home">
+<area shape="rect" id="Node000001" title="Shows the admin dashboard with active sessions and available movies." alt="" coords="5,68,93,98"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#acf37f8cac435e30b059d8778d8cbfdcf" title="Checks whether any admin account has been created." alt="" coords="151,5,280,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,65,140,44,159,39,154,42,142,49,89,70"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a403a7cacc29353a43cc19f5f5bedcb3b" title="Deletes sessions and patron tickets that have exceeded their time limits." alt="" coords="141,58,291,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="92,80,127,82,123,84,94,85"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#a70572a043b8b268e17e3c13da8d769d1" title="Returns the public base URL used in patron join links and QR codes." alt="" coords="151,131,280,160"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="88,96,142,116,159,125,154,125,140,121,88,101"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#af0efa58962e58f8d79b3186e3d3c996c" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="339,68,512,98"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="291,80,326,82,321,83,292,85"/>
+</map>

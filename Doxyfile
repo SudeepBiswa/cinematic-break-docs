@@ -1,0 +1,66 @@
+# Doxygen configuration for the Cinematic Break Pilot System.
+# Run "doxygen Doxyfile" from this folder, with the source repository
+# cloned next to it as ../Cinematic-Break-Pilot-System.
+
+PROJECT_NAME           = "Cinematic Break Pilot System"
+PROJECT_BRIEF          = "Low-latency synchronized companion streaming for movie theaters"
+
+INPUT                  = ../Cinematic-Break-Pilot-System/README.md \
+                         ../Cinematic-Break-Pilot-System/app
+FILE_PATTERNS          = *.py *.md *.html *.js
+RECURSIVE              = YES
+EXCLUDE                = ../Cinematic-Break-Pilot-System/app/static/lucide.min.js \
+                         ../Cinematic-Break-Pilot-System/app/static/hls
+
+# Front end: Doxygen has no JavaScript parser, so templates and .js files go
+# through tools/doxy_js_filter.py, which turns them into declarations it can read.
+EXTENSION_MAPPING      = html=C++ js=C++
+FILTER_PATTERNS        = "*.html=python -I tools/doxy_js_filter.py" \
+                         "*.js=python -I tools/doxy_js_filter.py"
+
+# Back end: read Doxygen commands (@brief, @param, @return) inside Python docstrings
+PYTHON_DOCSTRING       = NO
+USE_MDFILE_AS_MAINPAGE = ../Cinematic-Break-Pilot-System/README.md
+FULL_PATH_NAMES        = YES
+STRIP_FROM_PATH        = ../Cinematic-Break-Pilot-System
+
+# HTML only, written to docs/ for GitHub Pages
+OUTPUT_DIRECTORY       = .
+HTML_OUTPUT            = docs
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+SEARCHENGINE           = YES
+
+# Look: dark style on the app's red hue, plus the Cinematic Break theme
+HTML_COLORSTYLE        = DARK
+HTML_COLORSTYLE_HUE    = 357
+HTML_COLORSTYLE_SAT    = 0
+HTML_COLORSTYLE_GAMMA  = 100
+HTML_EXTRA_STYLESHEET  = theme.css
+# Copied into docs/ so GitHub Pages serves the files as-is (no Jekyll processing)
+HTML_EXTRA_FILES       = .nojekyll
+DOT_COMMON_ATTR        = "fontname=\"Segoe UI\",fontsize=10"
+
+# Optimize output for Python (Doxygen's recommended setting for Python projects)
+OPTIMIZE_OUTPUT_JAVA   = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# Do not publish the source code itself; list references by name only
+SOURCE_BROWSER         = NO
+INLINE_SOURCES         = NO
+VERBATIM_HEADERS       = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+# Call graphs (require Graphviz; DOT_PATH is where winget installed it on this PC)
+HAVE_DOT               = YES
+DOT_PATH               = "C:/Program Files/Graphviz/bin"
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+DOT_IMAGE_FORMAT       = svg
+
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = NO

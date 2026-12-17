@@ -1,0 +1,5 @@
+<map id="main.record_failed_attempt" name="main.record_failed_attempt">
+<area shape="rect" id="Node000001" title="Adds one failed attempt to the rate&#45;limit record for a key." alt="" coords="5,5,136,54"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a60ca29f4c90c387c113395e20dcdf1a3" title="Determines the client&#39;s IP address for rate limiting." alt="" coords="184,15,312,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,27,171,29,165,30,136,32"/>
+</map>

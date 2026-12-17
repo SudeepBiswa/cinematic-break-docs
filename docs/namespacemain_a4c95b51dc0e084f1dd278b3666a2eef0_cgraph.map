@@ -1,0 +1,18 @@
+<map id="main.process_login" name="main.process_login">
+<area shape="rect" id="Node000001" title="Checks admin credentials and starts a logged&#45;in session." alt="" coords="5,137,141,167"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#acf37f8cac435e30b059d8778d8cbfdcf" title="Checks whether any admin account has been created." alt="" coords="204,5,333,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,135,128,91,156,66,187,45,200,40,196,43,190,49,160,70,131,95,89,138"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#aa15f1e11209ece375aa184ba38738d19" title="Rejects the caller if its key has too many recent failed attempts." alt="" coords="194,59,342,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="111,135,217,92,214,97,113,139"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a60ca29f4c90c387c113395e20dcdf1a3" title="Determines the client&#39;s IP address for rate limiting." alt="" coords="396,137,524,167"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="140,149,189,148,348,148,383,150,378,152,348,153,189,153,142,154"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#a8533c04586b20372e5854c8501a554d2" title="Removes the rate&#45;limit record for a key, typically after a successful attempt." alt="" coords="197,163,340,192"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="141,158,184,165,179,167,142,164"/>
+<area shape="rect" id="Node000006" href="$namespacemain.html#a6aef2c185e0c6d8f0ab581aacbca3e82" title="Checks whether the request arrived over HTTPS." alt="" coords="189,216,348,246"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="106,165,190,202,207,210,202,211,188,207,106,170"/>
+<area shape="rect" id="Node000007" href="$namespacemain.html#a795df98df2ccdf1ac75da222c30ffc85" title="Adds one failed attempt to the rate&#45;limit record for a key." alt="" coords="203,269,334,318"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="88,165,132,209,190,255,197,261,192,261,187,260,129,213,87,170"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="307,86,411,130,405,132,306,92"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="339,165,383,162,378,163,341,171"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="328,266,346,255,395,216,434,180,438,177,398,220,350,260,330,271"/>
+</map>

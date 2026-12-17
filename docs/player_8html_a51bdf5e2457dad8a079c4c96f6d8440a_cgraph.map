@@ -1,0 +1,5 @@
+<map id="updateVolumeIcon" name="updateVolumeIcon">
+<area shape="rect" id="Node000001" title="Updates the mute button icon to match the current volume." alt="" coords="5,5,140,35"/>
+<area shape="rect" id="Node000002" href="$base_8html.html#a8d63862544b70d255de02b99b40ae32c" title="Closes the session modal when the user clicks the dark backdrop around it." alt="" coords="188,5,250,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,18,175,20,169,20,140,23"/>
+</map>

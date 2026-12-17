@@ -1,0 +1,5 @@
+<map id="main.get_session_qr" name="main.get_session_qr">
+<area shape="rect" id="Node000001" title="Generates a QR code that links patrons to the session&#39;s player page." alt="" coords="5,5,148,35"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a70572a043b8b268e17e3c13da8d769d1" title="Returns the public base URL used in patron join links and QR codes." alt="" coords="196,5,325,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,18,182,20,177,20,148,23"/>
+</map>

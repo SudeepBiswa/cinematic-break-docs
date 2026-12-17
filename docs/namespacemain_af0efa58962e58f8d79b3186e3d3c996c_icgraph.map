@@ -1,0 +1,21 @@
+<map id="main.cleanup_session_hls" name="main.cleanup_session_hls">
+<area shape="rect" id="Node000001" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="627,175,801,204"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a403a7cacc29353a43cc19f5f5bedcb3b" title="Deletes sessions and patron tickets that have exceeded their time limits." alt="" coords="426,76,577,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="660,168,561,128,562,122,666,168"/>
+<area shape="rect" id="Node000008" href="$namespacemain.html#a5d7f8364e7d798deb495f02ae1128b26" title="Starts a new screening session and its 100 patron tickets." alt="" coords="432,148,572,178"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="609,177,572,174,572,169,614,177"/>
+<area shape="rect" id="Node000009" href="$namespacemain.html#af2c791c4dfa7594e6132500a09b49d4e" title="Ends every session." alt="" coords="424,201,579,231"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="609,203,580,209,579,204,614,202"/>
+<area shape="rect" id="Node000010" href="$namespacemain.html#af6ac742cef8118e4915758a6f44f4a54" title="Ends one session." alt="" coords="436,255,567,284"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="664,210,580,245,549,257,548,251,578,240,659,211"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#aabb245a2a91ee4699193ca7b3eda1c19" title="Background loop that runs cleanup_expired_sessions every 5 seconds." alt="" coords="190,5,376,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="430,70,375,49,342,38,341,33,377,44,435,69"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#a61fa62dfd1130c68870c0db894fbaee7" title="Returns a session&#39;s master clock so the patron player can stay in sync." alt="" coords="203,59,362,88"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="408,90,363,86,363,81,414,89"/>
+<area shape="rect" id="Node000006" href="$namespacemain.html#aa184b6dce1168429ec231064add02916" title="Shows the admin dashboard with active sessions and available movies." alt="" coords="239,112,326,142"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="408,112,328,124,327,119,414,110"/>
+<area shape="rect" id="Node000007" href="$namespacemain.html#a7b864c4bb58bb2e087478bb0062bbf3f" title="Saves the external DNS name and session timeout." alt="" coords="216,165,350,195"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="435,130,377,156,342,167,340,162,375,151,430,132"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#aa047d7b24442c2db7b7dc2758df2bf16" title="Starts the auto_timeout_checker background task when the application starts." alt="" coords="5,5,142,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="172,22,143,23,141,18,176,19"/>
+</map>

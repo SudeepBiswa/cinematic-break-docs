@@ -1,0 +1,7 @@
+<map id="triggerTamperBan" name="triggerTamperBan">
+<area shape="rect" id="Node000001" title="Bans this ticket after watermark tampering and stops playback." alt="" coords="5,32,134,62"/>
+<area shape="rect" id="Node000002" href="$player_8html.html#ab2ac6f95ac1198b1ee6feaf9eb99ca35" title="Estimates the current live position of the movie in seconds." alt="" coords="182,5,273,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,33,169,30,163,31,135,39"/>
+<area shape="rect" id="Node000003" href="$player_8html.html#ac527dc5cb11d165f983f59308f24c5af" title="Attaches the session&#39;s HLS stream to the video element." alt="" coords="198,59,256,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="134,55,186,66,180,66,134,60"/>
+</map>

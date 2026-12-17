@@ -1,0 +1,5 @@
+<map id="main.view_login" name="main.view_login">
+<area shape="rect" id="Node000001" title="Shows the admin login page." alt="" coords="5,5,121,35"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#acf37f8cac435e30b059d8778d8cbfdcf" title="Checks whether any admin account has been created." alt="" coords="169,5,298,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,18,156,20,151,20,121,23"/>
+</map>

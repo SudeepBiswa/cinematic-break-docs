@@ -1,0 +1,5 @@
+<map id="main.get_video_codec" name="main.get_video_codec">
+<area shape="rect" id="Node000001" title="Reads the codec name of a video file&#39;s first video stream with ffprobe." alt="" coords="194,5,346,35"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a5d7f8364e7d798deb495f02ae1128b26" title="Starts a new screening session and its 100 patron tickets." alt="" coords="5,5,146,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,20,146,23,146,18,181,20"/>
+</map>

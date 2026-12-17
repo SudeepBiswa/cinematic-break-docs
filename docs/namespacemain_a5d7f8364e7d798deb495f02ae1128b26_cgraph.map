@@ -1,0 +1,9 @@
+<map id="main.create_session" name="main.create_session">
+<area shape="rect" id="Node000001" title="Starts a new screening session and its 100 patron tickets." alt="" coords="5,59,146,88"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#af0efa58962e58f8d79b3186e3d3c996c" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="194,5,367,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,56,208,38,203,41,136,61"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a77db55aa2c4744b3f232ed38f4fc9975" title="Reads the codec name of a video file&#39;s first video stream with ffprobe." alt="" coords="204,59,356,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,71,191,73,186,74,146,76"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a46b24895cb58114433b5a937404953db" title="Reads a video file&#39;s duration with ffprobe." alt="" coords="196,112,365,142"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="136,86,208,107,203,108,135,92"/>
+</map>

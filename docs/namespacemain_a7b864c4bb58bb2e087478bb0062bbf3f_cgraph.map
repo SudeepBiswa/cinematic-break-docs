@@ -1,0 +1,15 @@
+<map id="main.save_settings" name="main.save_settings">
+<area shape="rect" id="Node000001" title="Saves the external DNS name and session timeout." alt="" coords="5,88,139,118"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#aa15f1e11209ece375aa184ba38738d19" title="Rejects the caller if its key has too many recent failed attempts." alt="" coords="188,5,336,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,85,214,39,211,44,109,90"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a60ca29f4c90c387c113395e20dcdf1a3" title="Determines the client&#39;s IP address for rate limiting." alt="" coords="408,57,536,87"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="138,95,393,76,391,81,139,100"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a403a7cacc29353a43cc19f5f5bedcb3b" title="Deletes sessions and patron tickets that have exceeded their time limits." alt="" coords="187,182,337,231"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,116,188,167,199,175,194,175,185,172,98,121"/>
+<area shape="rect" id="Node000006" href="$namespacemain.html#a795df98df2ccdf1ac75da222c30ffc85" title="Adds one failed attempt to the rate&#45;limit record for a key." alt="" coords="197,109,327,158"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="139,111,184,120,179,122,140,116"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="325,33,397,52,391,54,325,38"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#af0efa58962e58f8d79b3186e3d3c996c" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="385,192,558,222"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="337,204,372,207,367,207,337,209"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="327,112,406,91,401,93,328,117"/>
+</map>

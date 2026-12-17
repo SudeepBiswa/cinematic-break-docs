@@ -1,0 +1,7 @@
+<map id="onclick" name="onclick">
+<area shape="rect" id="Node000001" title="Closes the session modal when the user clicks the dark backdrop around it." alt="" coords="188,32,250,62"/>
+<area shape="rect" id="Node000002" href="$player_8html.html#a1c2cce353af05dfa7f5afb0f0e4ed458" title="Plays or pauses the video for the patron." alt="" coords="31,5,114,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,39,115,30,115,25,175,37"/>
+<area shape="rect" id="Node000003" href="$player_8html.html#a51bdf5e2457dad8a079c4c96f6d8440a" title="Updates the mute button icon to match the current volume." alt="" coords="5,59,140,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="169,56,141,64,140,59,175,55"/>
+</map>

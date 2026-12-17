@@ -1,0 +1,13 @@
+<map id="main.cleanup_expired_sessions" name="main.cleanup_expired_sessions">
+<area shape="rect" id="Node000001" title="Deletes sessions and patron tickets that have exceeded their time limits." alt="" coords="424,76,574,124"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#aabb245a2a91ee4699193ca7b3eda1c19" title="Background loop that runs cleanup_expired_sessions every 5 seconds." alt="" coords="190,5,376,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="429,69,375,49,341,38,341,33,377,44,434,69"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a61fa62dfd1130c68870c0db894fbaee7" title="Returns a session&#39;s master clock so the patron player can stay in sync." alt="" coords="203,59,362,88"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="406,89,363,86,363,81,411,89"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#aa184b6dce1168429ec231064add02916" title="Shows the admin dashboard with active sessions and available movies." alt="" coords="239,112,326,142"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="406,112,327,124,327,119,411,111"/>
+<area shape="rect" id="Node000006" href="$namespacemain.html#a7b864c4bb58bb2e087478bb0062bbf3f" title="Saves the external DNS name and session timeout." alt="" coords="216,165,350,195"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="434,131,377,156,342,167,341,162,375,151,429,132"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#aa047d7b24442c2db7b7dc2758df2bf16" title="Starts the auto_timeout_checker background task when the application starts." alt="" coords="5,5,142,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="171,21,143,23,141,18,176,19"/>
+</map>

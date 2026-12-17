@@ -1,0 +1,11 @@
+<map id="main.record_failed_attempt" name="main.record_failed_attempt">
+<area shape="rect" id="Node000001" title="Adds one failed attempt to the rate&#45;limit record for a key." alt="" coords="215,76,345,124"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a4261988c823ff67fbbf9c2490bc4ff7c" title="Changes the logged&#45;in admin&#39;s password." alt="" coords="5,5,167,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,69,166,49,137,38,136,33,168,44,218,68"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a4c95b51dc0e084f1dd278b3666a2eef0" title="Checks admin credentials and starts a logged&#45;in session." alt="" coords="18,59,154,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,90,155,85,154,80,202,88"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a1448c7c159c066835a070c42cb6d61f8" title="Creates the first admin account and logs it in." alt="" coords="16,112,156,142"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="197,112,157,120,156,115,202,110"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#a7b864c4bb58bb2e087478bb0062bbf3f" title="Saves the external DNS name and session timeout." alt="" coords="19,165,153,195"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="218,131,168,156,137,167,136,162,166,151,213,132"/>
+</map>

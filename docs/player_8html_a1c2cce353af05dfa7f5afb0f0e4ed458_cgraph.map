@@ -1,0 +1,5 @@
+<map id="togglePlay" name="togglePlay">
+<area shape="rect" id="Node000001" title="Plays or pauses the video for the patron." alt="" coords="5,5,89,35"/>
+<area shape="rect" id="Node000002" href="$base_8html.html#a8d63862544b70d255de02b99b40ae32c" title="Closes the session modal when the user clicks the dark backdrop around it." alt="" coords="137,5,199,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,18,124,20,118,21,89,23"/>
+</map>

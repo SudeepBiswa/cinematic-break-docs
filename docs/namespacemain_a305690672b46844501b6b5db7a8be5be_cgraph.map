@@ -1,0 +1,5 @@
+<map id="main.get_settings" name="main.get_settings">
+<area shape="rect" id="Node000001" title="Shows the settings page." alt="" coords="5,5,133,35"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#acf37f8cac435e30b059d8778d8cbfdcf" title="Checks whether any admin account has been created." alt="" coords="181,5,310,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,18,168,20,163,20,133,23"/>
+</map>

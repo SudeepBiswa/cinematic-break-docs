@@ -1,0 +1,7 @@
+<map id="getLiveTime" name="getLiveTime">
+<area shape="rect" id="Node000001" title="Estimates the current live position of the movie in seconds." alt="" coords="223,32,314,62"/>
+<area shape="rect" id="Node000002" href="$player_8html.html#a8260104f4141ceb14133a2e4938f2f3f" title="Bans this ticket after watermark tampering and stops playback." alt="" coords="26,5,154,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,38,155,32,155,27,210,37"/>
+<area shape="rect" id="Node000003" href="$player_8html.html#a1e2aa6c0db5dc6a54f0f9cdf1549ab1d" title="Applies the admin&#39;s pause or resume to this player." alt="" coords="5,59,175,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,56,176,63,175,58,210,55"/>
+</map>

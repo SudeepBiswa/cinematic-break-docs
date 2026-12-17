@@ -1,0 +1,9 @@
+<map id="main.clear_rate_limit" name="main.clear_rate_limit">
+<area shape="rect" id="Node000001" title="Removes the rate&#45;limit record for a key, typically after a successful attempt." alt="" coords="215,59,357,88"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a4261988c823ff67fbbf9c2490bc4ff7c" title="Changes the logged&#45;in admin&#39;s password." alt="" coords="5,5,167,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,55,145,38,145,33,215,53"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a4c95b51dc0e084f1dd278b3666a2eef0" title="Checks admin credentials and starts a logged&#45;in session." alt="" coords="18,59,154,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,74,154,76,154,71,202,73"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a1448c7c159c066835a070c42cb6d61f8" title="Creates the first admin account and logs it in." alt="" coords="16,112,156,142"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="216,92,145,114,144,109,210,93"/>
+</map>

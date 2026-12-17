@@ -1,0 +1,9 @@
+<map id="main.startup_event" name="main.startup_event">
+<area shape="rect" id="Node000001" title="Starts the auto_timeout_checker background task when the application starts." alt="" coords="5,15,142,44"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#aabb245a2a91ee4699193ca7b3eda1c19" title="Background loop that runs cleanup_expired_sessions every 5 seconds." alt="" coords="190,15,376,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,27,176,29,171,30,142,32"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a403a7cacc29353a43cc19f5f5bedcb3b" title="Deletes sessions and patron tickets that have exceeded their time limits." alt="" coords="424,5,574,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="377,27,411,30,406,30,377,32"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#af0efa58962e58f8d79b3186e3d3c996c" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="622,15,796,44"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="575,27,609,30,604,30,575,32"/>
+</map>

@@ -1,0 +1,14 @@
+<map id="main.change_password" name="main.change_password">
+<area shape="rect" id="Node000001" title="Changes the logged&#45;in admin&#39;s password." alt="" coords="5,84,167,114"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#aa15f1e11209ece375aa184ba38738d19" title="Rejects the caller if its key has too many recent failed attempts." alt="" coords="215,5,363,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,81,236,39,233,43,128,86"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#a60ca29f4c90c387c113395e20dcdf1a3" title="Determines the client&#39;s IP address for rate limiting." alt="" coords="411,84,539,114"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="167,95,215,95,363,95,398,97,393,98,363,100,215,100,168,100"/>
+<area shape="rect" id="Node000004" href="$namespacemain.html#a8533c04586b20372e5854c8501a554d2" title="Removes the rate&#45;limit record for a key, typically after a successful attempt." alt="" coords="218,109,360,139"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="167,106,205,113,200,114,167,112"/>
+<area shape="rect" id="Node000005" href="$namespacemain.html#a795df98df2ccdf1ac75da222c30ffc85" title="Adds one failed attempt to the rate&#45;limit record for a key." alt="" coords="224,162,354,211"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="123,112,219,154,214,157,122,117"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="326,33,427,77,421,78,326,38"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="360,112,398,109,393,110,361,117"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="341,159,425,121,431,120,343,164"/>
+</map>

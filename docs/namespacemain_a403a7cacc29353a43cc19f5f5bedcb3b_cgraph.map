@@ -1,0 +1,5 @@
+<map id="main.cleanup_expired_sessions" name="main.cleanup_expired_sessions">
+<area shape="rect" id="Node000001" title="Deletes sessions and patron tickets that have exceeded their time limits." alt="" coords="5,5,156,54"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#af0efa58962e58f8d79b3186e3d3c996c" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="204,15,377,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,27,191,29,185,30,156,32"/>
+</map>

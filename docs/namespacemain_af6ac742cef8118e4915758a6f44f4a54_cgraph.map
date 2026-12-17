@@ -1,0 +1,5 @@
+<map id="main.stop_session" name="main.stop_session">
+<area shape="rect" id="Node000001" title="Ends one session." alt="" coords="5,5,136,35"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#af0efa58962e58f8d79b3186e3d3c996c" title="Stops a session&#39;s FFmpeg encoder and deletes its HLS output." alt="" coords="184,5,357,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,18,170,20,165,20,136,23"/>
+</map>

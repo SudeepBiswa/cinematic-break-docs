@@ -1,0 +1,7 @@
+<map id="main.get_base_url" name="main.get_base_url">
+<area shape="rect" id="Node000001" title="Returns the public base URL used in patron join links and QR codes." alt="" coords="196,32,325,62"/>
+<area shape="rect" id="Node000002" href="$namespacemain.html#a4d4349945cd7a2eafbeeab874f4f82a0" title="Generates a QR code that links patrons to the session&#39;s player page." alt="" coords="5,5,148,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,36,148,33,148,28,183,35"/>
+<area shape="rect" id="Node000003" href="$namespacemain.html#aa184b6dce1168429ec231064add02916" title="Shows the admin dashboard with active sessions and available movies." alt="" coords="33,59,120,88"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="178,59,121,70,120,65,183,58"/>
+</map>
